@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Cumple</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+    integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+    crossorigin="anonymous"></script>
+  <style>
+    body {
+      background-image: url(fondo.jpeg);
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 40px;
+      color: red;
+      font-family: algerian;
+    }
+
+    #boton {
+      font-size: 16px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background-color: #4CAF50;
+      color: white;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .centrado {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 9999;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container text-center"
+    style="border: solid rgba(220, 9, 195, 0.503) 2px; background-color: rgba(51, 101, 200, 0.385); border-radius: 40px; width:95%; height: 95%;">
+    <div class="row">
+      <div class="col" style="display: flex; justify-content: center;">
+        <img src="derecha.gif" alt="ft" style="display: flex; align-items: end; justify-content: end;" width="100%"
+          height="100%">
+      </div>
+      <div class="col-6"
+        style="display: flex; justify-content: center; align-items: center; height: 92vh; border-radius: 10px; background-image: url(fondo\ peque.jpg); margin: 5px;">
+        <div class="card text-center"
+          style="display: flex; flex-direction: column; justify-content: center; align-items: center; background-color: pink;">
+          <div class="card-header">
+            <h1>Feliz Cumpleaños!!</h1>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title" style="font-family: Goudy Stout; color: rgb(255, 157, 0)">Porque para mí siempre
+              serás importante</h5>
+            <button onclick="toggleMusic()"
+              style="color: rgb(255, 255, 255); border-radius: 30px; background-color: black;">Musica pa
+              celebrar</button>
+
+            <audio id="miMusica" loop>
+              <source src="carta/La Oreja de Van Gogh - Paris (Official Video).mp3" type="audio/mpeg">
+            </audio>
+
+            <script>
+              const music = document.getElementById("miMusica");
+              function toggleMusic() {
+                if (music.paused) {
+                  music.play();
+                } else {
+                  music.pause();
+                }
+              }
+            </script>
+
+            <p class="card-text" style="font-family: Matura MT Script Capitals; color: rgb(255, 0, 119);">Espero te
+              guste</p>
+            <button id="boton">Abrir carta</button>
+          </div>
+          <div class="card-footer text-body-secondary"
+            style="font-family: Edwardian Script ITC; color: black; font-size: 50px;">
+            8 de agosto, el día más especial
+          </div>
+        </div>
+      </div>
+
+      <div class="col" style="display: flex; justify-content: center;">
+        <img src="izquierda.gif" alt="ft" width="110%" height="100%">
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+  <script>
+    let boton = document.getElementById("boton");
+    let tamaño = 20;
+    let contador = 1;
+
+    boton.style.fontSize = tamaño + "px";
+    boton.style.padding = "20px 30px";
+    boton.style.border = "none";
+    boton.style.borderRadius = "30px";
+    boton.style.backgroundColor = "#6f42c1";
+    boton.style.color = "white";
+    boton.style.cursor = "pointer";
+    boton.style.transition = "all 0.5s ease";
+
+    boton.addEventListener("click", () => {
+      boton.textContent = "Presiona el boton"
+      tamaño += 10;
+      boton.style.fontSize = tamaño + "px";
+      if (contador == 2) {
+        boton.textContent = "JSJSJ otra ves";
+      }
+      if (contador == 3) {
+        boton.textContent = "Como estas??";
+      }
+      if (contador == 4) {
+        boton.textContent = "Espero que te encuntres bien en este dia tan especial jsjs";
+      }
+      if (contador == 5) {
+        boton.textContent = "Sabes aunque pa ti yo.. bueno no soy muy especial";
+      }
+      if (contador == 6) {
+        boton.textContent = "Para mi lo sigues siendo";
+      }
+      if (contador == 7) {
+        boton.textContent = "Por eso pa mi nunca sera un dia ordinario en 8 del 10";
+      }
+      if (contador == 8) {
+        boton.textContent = "Siempre sera el dia mas especial de la persona mas especial pa mi";
+      }
+      if (contador == 9) {
+        boton.textContent = "POR ESO...";
+      }
+      if (contador == 10) {
+        boton.textContent = "En este dia...";
+      }
+      if (contador == 11) {
+        boton.textContent = "Tan especial pa ambos";
+      }
+      if (contador == 12) {
+        boton.textContent = "Te quiero desir";
+      }
+      if (contador == 13) {
+        boton.textContent = "!!FELIZ...!!";
+      }
+      if (contador == 14) {
+        boton.textContent = "!!CUMPLEAÑOSSSS!!";
+      }
+      if (contador === 15) {
+        window.location.href = "carta/index.html";
+      }
+      contador++;
+    });
+  </script>
+  <script>
+  </script>
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <style>
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            background:
+                linear-gradient(rgba(255, 234, 0, 0.501), rgba(255, 0, 0, 0.4)),
+                url("fondo.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        h1 {
+            color: rgb(13, 0, 255);
+            font-family: "Matura MT Script Capitals";
+            font-size: 50px;
+        }
+
+        h2 {
+            color: blue;
+            font-family: Broadway;
+            font-size: 40px;
+        }
+
+        h3 {
+            color: black;
+            font-family: "Goudy Stout";
+            font-size: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container text-center">
+        <div class="row" style="height: 100vh;">
+            <div class="col d-flex align-items-start justify-content-center">
+                <h1>Carta para la mas linda del mundo!!</h1>
+            </div>
+            <div class="col d-flex align-items-center justify-content-center">
+                <div class="accordion" id="accordionExample">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne"
+                                style="background-color: rgba(0, 0, 255, 0.495);">
+                                <h3>Primera parte</h3>
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show"
+                            data-bs-parent="#accordionExample"
+                            style="color: white; background-color: rgba(0, 0, 0, 0.732);">
+                            <div class="accordion-body">
+                                Bueno primeramente feliz cumpleaños Mile realmente tenia pensado llamarte a media noche
+                                para desearte feliz cumple a media noche pero bueno entiendo que estabas ocupada y bueno
+                                esta bien lo entiendo aun asi quiero darte un regalo, se que antes ya te di una carta
+                                similar y bueno lo siento esta es la forma mas grafica en la que puedo demostrarte mi
+                                cariño con lo que se hacer yo asi espero te guste.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                style="background-color: rgba(0, 110, 255, 0.559);" data-bs-target="#collapseTwo"
+                                aria-expanded="false" aria-controls="collapseTwo">
+                                <h3>Segunda parte</h3>
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample"
+                            style="color: white; background-color: rgba(0, 0, 0, 0.732);">
+                            <div class="accordion-body">
+                                En este tu dia espero que te la pases genial nunca me olvidare de ti y por eso es que
+                                siempre recordare los 8 del 10 como un dia especial por que tu siempre seras especial
+                                para mi y bueno ahora te invito a que pasemos aunque sea un momento en tus cumpleaños si
+                                puedes escribeme que si podras, tenia pensado cuando salgas de la U yo iria hasta sierto
+                                punto donde nos encontrariamos solo sera un momento asi que no te preocupes de la
+                                hora...
+                                Y bueno desearte mis mas grandes deseos en tu vida espero estes bien y tambien espero
+                                que se te cumplan todas tus metas y objetivos en este año eres una persona muy capaz y
+                                se que conseguiras todo lo que te propongas por eso no me preocupo pero si alguna ves te
+                                sientes mal o sola no olvides que siempre tendras a un amigo que siempre estara ahi sin
+                                importar el tiempo que pase.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                style="background-color: rgba(0, 255, 255, 0.497);" data-bs-target="#collapseThree"
+                                aria-expanded="false" aria-controls="collapseThree">
+                                <h3>Despedida</h3>
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body" style="color: white; background-color: rgba(0, 0, 0, 0.732);">
+                                <button onclick="toggleMusic()"
+                                    style="background-color: black; color: red; border-radius: 40px;">Hice esta pagina
+                                    escuchando esta musica por ti</button><br>
+
+                                <audio id="miMusica" loop>
+                                    <source src="../3AM - Luna (Letra).mp3" type="audio/mpeg">
+                                </audio>
+
+                                <script>
+                                    const music = document.getElementById("miMusica");
+                                    function toggleMusic() {
+                                        if (music.paused) {
+                                            music.play();
+                                        } else {
+                                            music.pause();
+                                        }
+                                    }
+                                </script>
+                                PRIMERO QUE NADA ESCUCHA TODA LA MUSICA JSJSJ PORFA!! <br>
+                                Aun recuerdo cuando intente hacerte una fista en el cole por tus cumple nunca lo
+                                olvidare y nunca me arrepentire de haberlo hecho por que apesar de los sacrificios que
+                                hice lo valio por ver tu sonrisa compartiendo con tus amigos y seres queridos, se que no
+                                estaban talves todos tus amigos pero se que estubieron personas muy importantes para ti
+                                me alegro aberte regalado ese momento y al igual que hece dia hoy estoy feliz por ti
+                                espero la pases bien y cerca de tus seres queridos yo estare celebrando por los 2 desde
+                                lejos y bueno no voy a negarte que me dolio que cuando te llame diga que estabas en otra
+                                llamada hablo de la media noche... pero entiendo estabas con la persona mas importante
+                                para ti y la que mas importancia tiene creo yo, yo solo sere alguien sin importancia
+                                pero para eres muy especial y al igual que ese dia cuando te hice esa pequeña fiesta
+                                estoy muy feliz de verte feliz con las personas que te quieren y son importantes para ti
+                                bueno me voy feliz cumple ctm jsjsj
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col align-self-end">
+                <h2>Gracias por leer <br> feliz cumple</h2>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
